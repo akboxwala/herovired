@@ -1,0 +1,24 @@
+git config --global user.email "prashant@gmail.com"
+
+git config --global user.name "Prashant Dey"
+**********************************************
+
+git init
+
+git add name.py
+
+git commit -m "SOme msg"
+
+git push
+************************************
+
+git config --global --list
+
+
+
+
+
+
+
+
+
